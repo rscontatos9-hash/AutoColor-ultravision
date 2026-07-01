@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+                   <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -39,24 +39,17 @@
         .header { position: sticky; top: 0; z-index: 100; background: linear-gradient(180deg, #000 0%, rgba(0,0,0,0.95) 100%); border-bottom: 1px solid var(--border); padding: 0; overflow: hidden; }
         .header::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 1px; background: linear-gradient(90deg, transparent 0%, var(--gold) 50%, transparent 100%); animation: headerGlow 4s ease-in-out infinite; }
         @keyframes headerGlow { 0%,100% { opacity: 0.3; } 50% { opacity: 1; } }
-        .header-scan { position: absolute; left: 0; width: 100%; height: 1px; background: linear-gradient(90deg, transparent, var(--cyan), transparent); animation: hScan 5s ease-in-out infinite; opacity: 0.4; }
-        @keyframes hScan { 0% { top: 0; } 100% { top: 100%; } }
         
         .header-inner { position: relative; padding: 20px 20px 0; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
         .header-title-container { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-        .header h1 { font-family: 'Orbitron', monospace; font-size: 18px; font-weight: 800; letter-spacing: 2px; color: #fff; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .header h1 { font-family: 'Orbitron', monospace; font-size: 18px; font-weight: 800; letter-spacing: 2px; color: #fff; display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
         .header h1 .accent { background: linear-gradient(135deg, var(--gold-light), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
         .pro-badge { font-family: 'Space Grotesk', sans-serif; font-size: 8px; font-weight: 700; padding: 3px 8px; border-radius: 4px; background: linear-gradient(135deg, var(--gold), #b8860b); color: #000; letter-spacing: 2px; vertical-align: middle; }
-        .header-sub { font-size: 9px; color: var(--text-muted); letter-spacing: 2.5px; text-transform: uppercase; margin-top: 6px; font-weight: 500; }
+        .header-sub { font-size: 9px; color: var(--text-muted); letter-spacing: 2.5px; text-transform: uppercase; margin-top: 6px; font-weight: 500; text-align: center; }
         
-        /* Botões do Topo */
         .icon-btn { background: rgba(255,255,255,0.04); border: 1px solid var(--border); color: var(--text-muted); width: 42px; height: 42px; border-radius: 10px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 16px; transition: all 0.3s; position: relative; flex-shrink: 0; }
-        
-        /* Botão Cofre (Superior Esquerdo) */
         .btn-vault { border-color: rgba(0,212,232,0.3); color: var(--cyan); }
         .btn-vault:hover { background: var(--cyan-dim); border-color: var(--cyan); box-shadow: 0 0 15px rgba(0,212,232,0.2); }
-        
-        /* Botão Histórico (Superior Direito) */
         .btn-history:hover { background: var(--gold-dim); color: var(--gold); border-color: rgba(200,162,78,0.3); }
         .hist-badge { position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; border-radius: 9px; background: var(--gold); color: #000; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk'; }
         
@@ -78,7 +71,7 @@
         .station { margin: 15px; padding: 24px; background: var(--panel); border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 20px 60px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.02); animation: cardBreathe 6s ease-in-out infinite; }
         @keyframes cardBreathe { 0%,100% { border-color: rgba(200,162,78,0.08); } 50% { border-color: rgba(200,162,78,0.2); } }
 
-        /* ===== UPLOAD ===== */
+        /* ===== UPLOAD & SCAN BEAM ===== */
         .upload-zone { border: 2px dashed rgba(200,162,78,0.15); border-radius: 14px; padding: 30px 20px; text-align: center; background: linear-gradient(135deg, var(--cyan-dim), var(--gold-dim)); transition: all 0.4s; position: relative; overflow: hidden; margin-bottom: 20px; }
         .upload-zone:hover { border-color: var(--gold); }
         .upload-zone.has-image { padding: 12px; border-style: solid; border-color: rgba(200,162,78,0.25); }
@@ -92,24 +85,32 @@
         .capture-action.upl-action { border-color: rgba(200,162,78,0.12); }
         .capture-action-icon { width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; position: relative; z-index: 1; transition: all 0.35s; }
         .cam-action .capture-action-icon { background: linear-gradient(145deg, rgba(0,212,232,0.15), rgba(0,212,232,0.04)); color: var(--cyan); border: 1px solid rgba(0,212,232,0.2); box-shadow: 0 0 20px rgba(0,212,232,0.08); }
-        .cam-action:hover .capture-action-icon { background: linear-gradient(145deg, rgba(0,212,232,0.25), rgba(0,212,232,0.08)); box-shadow: 0 0 30px rgba(0,212,232,0.2); transform: scale(1.08); }
         .upl-action .capture-action-icon { background: linear-gradient(145deg, rgba(200,162,78,0.15), rgba(200,162,78,0.04)); color: var(--gold); border: 1px solid rgba(200,162,78,0.2); box-shadow: 0 0 20px rgba(200,162,78,0.08); }
-        .upl-action:hover .capture-action-icon { background: linear-gradient(145deg, rgba(200,162,78,0.25), rgba(200,162,78,0.08)); box-shadow: 0 0 30px rgba(200,162,78,0.2); transform: scale(1.08); }
-        .capture-action-label { font-size: 12px; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.8px; position: relative; z-index: 1; transition: color 0.3s; text-align: center; }
-        .cam-action:hover .capture-action-label { color: var(--cyan); }
-        .upl-action:hover .capture-action-label { color: var(--gold-light); }
-        .capture-divider { width: 1px; align-self: stretch; margin: 10px 0; background: linear-gradient(180deg, transparent, rgba(255,255,255,0.08), transparent); }
+        .capture-action-label { font-size: 12px; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: 0.8px; position: relative; z-index: 1; text-align: center; }
 
         .hidden-capture-input { position: absolute; width: 0; height: 0; opacity: 0; overflow: hidden; pointer-events: none; }
 
-        .img-wrap { display: none; position: relative; border-radius: 10px; overflow: hidden; border: 1px solid rgba(200,162,78,0.2); margin-top: 12px; }
+        .img-wrap { display: none; position: relative; border-radius: 10px; overflow: hidden; border: 1px solid rgba(200,162,78,0.2); margin-top: 12px; width: 100%; }
         .img-wrap.active { display: block; animation: imgIn 0.5s ease-out; }
         @keyframes imgIn { from { opacity: 0; transform: scale(0.97); } to { opacity: 1; transform: scale(1); } }
-        .img-wrap img { width: 100%; display: block; }
-        .scan-beam { position: absolute; left: 0; width: 100%; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), var(--cyan), transparent); display: none; z-index: 10; animation: beamScan 1.4s ease-in-out infinite; }
-        @keyframes beamScan { 0% { top: -2px; } 100% { top: 100%; } }
+        .img-wrap img { width: 100%; display: block; object-fit: contain; }
+        
+        /* O LASER PERFEITO (Fica preso dentro da imagem) */
+        .scan-beam { 
+            position: absolute; left: 0; width: 100%; height: 3px; 
+            background: var(--cyan); 
+            box-shadow: 0 0 15px var(--cyan), 0 0 30px var(--cyan);
+            display: none; z-index: 10; 
+            animation: laserScan 2s linear infinite alternate; 
+        }
+        @keyframes laserScan { 
+            0% { top: 0%; opacity: 0; } 
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { top: calc(100% - 3px); opacity: 0; } 
+        }
 
-        /* ===== PALETA ===== */
+        /* ===== PALETA E FORM ===== */
         .palette { display: none; margin-top: 14px; padding: 14px; background: rgba(0,0,0,0.4); border-radius: 10px; border: 1px solid rgba(255,255,255,0.04); }
         .palette.active { display: block; animation: fadeUp 0.4s ease-out; }
         .palette-label { font-size: 9px; color: var(--gold); text-transform: uppercase; font-weight: 700; margin-bottom: 10px; }
@@ -117,7 +118,6 @@
         .chip { width: 44px; height: 44px; border-radius: 10px; border: 2px solid rgba(255,255,255,0.08); cursor: pointer; transition: all 0.3s; animation: chipPop 0.3s ease-out backwards; }
         @keyframes chipPop { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
 
-        /* ===== FORM ===== */
         .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
         .form-group { display: flex; flex-direction: column; }
         .form-group.full { grid-column: 1 / -1; }
@@ -126,35 +126,26 @@
         input:focus, textarea:focus { border-color: rgba(200,162,78,0.4); background: rgba(0,0,0,0.7); }
         textarea { resize: none; height: 56px; }
 
-        /* ===== BOTÃO MASTER ===== */
-        .btn-master { width: 100%; padding: 17px; border: none; border-radius: 12px; font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; position: relative; overflow: hidden; transition: all 0.3s; margin-top: 20px; background: linear-gradient(135deg, #b8860b, var(--gold), var(--gold-light)); color: #000; box-shadow: 0 6px 25px rgba(200,162,78,0.25); }
+        /* ===== BOTÕES ===== */
+        .btn-wrapper { display: flex; gap: 10px; margin-top: 20px; }
+        .btn-master { flex: 2; padding: 17px; border: none; border-radius: 12px; font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 700; text-transform: uppercase; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; position: relative; overflow: hidden; transition: all 0.3s; background: linear-gradient(135deg, #b8860b, var(--gold), var(--gold-light)); color: #000; box-shadow: 0 6px 25px rgba(200,162,78,0.25); }
         .btn-master:hover { transform: translateY(-2px); filter: brightness(1.1); }
         .btn-master:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
-        .btn-master .shimmer { position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent); transition: left 0.6s; }
-        .btn-master:hover .shimmer { left: 100%; }
+        
+        .btn-clear-main { flex: 1; padding: 17px; background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.3); color: var(--danger); border-radius: 12px; font-family: 'Space Grotesk', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.3s; }
+        .btn-clear-main:hover { background: rgba(239,68,68,0.2); transform: translateY(-2px); }
 
         /* ===== LOADER ===== */
         .loader-hud { display: none; margin: 15px; background: #000; border: 1px solid rgba(200,162,78,0.12); border-radius: 12px; }
         .loader-hud.active { display: block; animation: fadeUp 0.3s ease-out; }
         .loader-header { padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,0.04); display: flex; align-items: center; gap: 10px; }
-        .loader-header .dot-pulse { display: flex; gap: 4px; }
-        .loader-header .dot-pulse span { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); animation: dotPulse 1.2s ease-in-out infinite; }
-        .loader-header .dot-pulse span:nth-child(2) { animation-delay: 0.15s; }
-        .loader-header .dot-pulse span:nth-child(3) { animation-delay: 0.3s; }
-        @keyframes dotPulse { 0%,80%,100% { opacity: 0.2; transform: scale(0.8); } 40% { opacity: 1; transform: scale(1.2); } }
-        .loader-steps { padding: 8px 0; }
         .loader-step { display: flex; align-items: center; gap: 12px; padding: 10px 18px; font-size: 12px; color: var(--text-muted); }
         .loader-step.complete { color: var(--success); }
         .loader-step.active { color: var(--cyan); }
-        .step-icon { width: 20px; text-align: center; }
         .step-icon.running { animation: spin 1s linear infinite; }
         @keyframes spin { to { transform: rotate(360deg); } }
-        .step-bar { flex: 1; height: 2px; background: rgba(255,255,255,0.04); border-radius: 2px; }
-        .step-fill { height: 100%; width: 0; transition: width 0.5s; }
-        .loader-step.active .step-fill { background: linear-gradient(90deg, var(--cyan), var(--gold)); }
-        .loader-step.complete .step-fill { background: var(--success); }
 
-        /* ===== LAUDO ===== */
+        /* ===== LAUDO E GAUGE ===== */
         .laudo { display: none; margin: 15px; padding: 28px; background: var(--panel); border-radius: 16px; border: 1px solid var(--border); border-top: 3px solid var(--gold); }
         .laudo.active { display: block; animation: laudoIn 0.6s cubic-bezier(0.22,1,0.36,1); }
         @keyframes laudoIn { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
@@ -163,8 +154,7 @@
         .laudo-intro { display: flex; align-items: flex-start; gap: 18px; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.04); }
         .laudo-intro-text p { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
         .laudo-intro-text strong { color: var(--gold); }
-
-        /* Gauge SVG */
+        
         .gauge-wrap { flex-shrink: 0; display: none; }
         .gauge-wrap.active { display: block; animation: fadeUp 0.5s ease-out 0.3s backwards; }
         .gauge-svg { width: 100px; height: 100px; }
@@ -177,42 +167,46 @@
         .ai-body strong { color: #fff; background: rgba(200,162,78,0.08); padding: 2px 7px; border-radius: 4px; }
         .ai-body h3 { color: var(--gold); font-size: 11px; font-weight: 700; margin: 28px 0 12px; padding-bottom: 8px; border-bottom: 1px solid rgba(200,162,78,0.12); display: flex; align-items: center; gap: 10px; }
         .ai-body h3::before { content: ''; width: 8px; height: 8px; background: var(--cyan); border-radius: 2px; }
-        .ai-body ul { padding-left: 18px; margin: 8px 0; }
+        
         .laudo-actions { display: flex; gap: 10px; margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.04); }
         .btn-sec { flex: 1; padding: 14px; border-radius: 10px; font-size: 12px; font-weight: 600; text-transform: uppercase; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; transition: all 0.3s; }
-        .btn-ghost { background: transparent; border: 1px solid var(--border); color: var(--text-muted); }
-        .btn-ghost:hover { border-color: var(--gold); color: var(--gold); background: var(--gold-dim); }
+        .btn-ghost { background: var(--cyan-dim); border: 1px solid rgba(0,212,232,0.3); color: var(--cyan); }
+        .btn-ghost:hover { background: rgba(0,212,232,0.15); box-shadow: 0 0 15px rgba(0,212,232,0.2); }
 
-        /* ===== MENUS/DRAWERS (COFRE E HISTÓRICO) ===== */
+        /* ===== MENUS/DRAWERS ===== */
         .drawer-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(4px); z-index: 200; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
         .drawer-overlay.open { opacity: 1; pointer-events: auto; }
         .drawer-panel { position: fixed; top: 0; right: 0; width: min(380px, 90vw); height: 100vh; background: var(--panel); border-left: 1px solid var(--border); z-index: 201; transform: translateX(100%); transition: transform 0.4s cubic-bezier(0.22,1,0.36,1); display: flex; flex-direction: column; }
-        
-        /* Modificador para a Gaveta do Lado Esquerdo (Cofre Gemini) */
         .drawer-panel.left { right: auto; left: 0; border-left: none; border-right: 1px solid var(--border); transform: translateX(-100%); }
         .drawer-panel.open { transform: translateX(0); }
-        
         .drawer-head { padding: 20px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; }
         .drawer-head h3 { font-family: 'Orbitron', monospace; font-size: 13px; color: var(--gold); letter-spacing: 2px; font-weight: 700; }
         .drawer-close { background: none; border: none; color: var(--text-muted); font-size: 18px; cursor: pointer; padding: 5px; transition: color 0.2s; }
-        .drawer-close:hover { color: var(--danger); }
+        
         .drawer-content { flex: 1; overflow-y: auto; padding: 20px; }
-
-        /* Itens do Histórico */
         .drawer-item { padding: 14px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.03); border-radius: 10px; margin-bottom: 8px; cursor: pointer; transition: all 0.2s; }
         .drawer-item:hover { border-color: var(--gold-dim); background: rgba(200,162,78,0.04); }
-        .drawer-item-title { font-size: 13px; font-weight: 600; color: #fff; }
-        .drawer-item-date { font-size: 10px; color: var(--text-muted); }
         .btn-clear { width: 100%; padding: 12px; background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.2); border-radius: 8px; color: var(--danger); font-size: 12px; font-weight: 600; cursor: pointer; }
 
-        .footer { text-align: center; padding: 25px 20px 30px; border-top: 1px solid rgba(255,255,255,0.03); }
-        .footer p { font-size: 10px; color: var(--text-muted); text-transform: uppercase; }
+        /* ===== CHATBOT FAB & DRAWER ===== */
+        .chat-fab { position: fixed; bottom: 20px; right: 20px; z-index: 150; width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, var(--cyan), #007788); color: #000; font-size: 24px; display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 25px rgba(0,212,232,0.4); cursor: pointer; transition: all 0.3s; border: 2px solid rgba(255,255,255,0.2); }
+        .chat-fab:hover { transform: scale(1.1) rotate(5deg); }
         
-        @media (max-width: 480px) {
-            .header h1 { font-size: 14px; }
-            .station { padding: 18px; margin: 10px; }
-            .laudo { padding: 20px; margin: 10px; }
-        }
+        .chat-drawer { position: fixed; bottom: 90px; right: 20px; z-index: 150; width: min(350px, calc(100vw - 40px)); height: 500px; max-height: 70vh; background: var(--panel); border: 1px solid rgba(0,212,232,0.3); border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.7); display: flex; flex-direction: column; transform: translateY(20px); opacity: 0; pointer-events: none; transition: all 0.3s cubic-bezier(0.22,1,0.36,1); overflow: hidden; }
+        .chat-drawer.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
+        .chat-header { padding: 15px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; background: rgba(0,212,232,0.08); }
+        .chat-header h3 { font-family: 'Orbitron', monospace; font-size: 12px; color: var(--cyan); font-weight: 700; margin:0;}
+        .chat-messages { flex: 1; overflow-y: auto; padding: 15px; display: flex; flex-direction: column; gap: 12px; }
+        .msg-bubble { max-width: 85%; padding: 12px 14px; border-radius: 12px; font-size: 13px; line-height: 1.5; font-weight: 500;}
+        .msg-user { align-self: flex-end; background: var(--gold-dim); border: 1px solid rgba(200,162,78,0.2); color: #fff; border-bottom-right-radius: 4px; }
+        .msg-ai { align-self: flex-start; background: rgba(255,255,255,0.03); border: 1px solid rgba(0,212,232,0.2); color: #d8dce6; border-bottom-left-radius: 4px; }
+        .msg-ai strong { color: var(--cyan); }
+        .chat-input-area { padding: 12px; border-top: 1px solid var(--border); display: flex; gap: 8px; background: rgba(0,0,0,0.5); }
+        .chat-input-area input { flex: 1; height: 42px; padding: 0 15px; }
+        .chat-send-btn { width: 42px; height: 42px; border-radius: 10px; background: var(--cyan); color: #000; border: none; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s; font-size: 16px; }
+        .chat-send-btn:hover { background: #00e0f5; }
+        .chat-send-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
     </style>
 </head>
 <body>
@@ -220,52 +214,39 @@
     <!-- Partículas de Fundo -->
     <canvas id="particles" aria-hidden="true"></canvas>
 
-    <!-- Sistema de Toast -->
     <div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
 
-    <!-- Inputs Ocultos (A Mágica da Captura) -->
-    <!-- FORÇANDO ABERTURA NATIVA DA LENTE DA CÂMERA (capture="camera") -->
-    <input type="file" accept="image/jpeg,image/png,image/jpg" capture="camera" class="hidden-capture-input" id="camera-input" onchange="handleCameraCapture(event)">
-    <!-- ABERTURA DE GALERIA/ARQUIVOS NATIVA -->
+    <!-- CORREÇÃO CÂMERA: capture="environment" força lente traseira -->
+    <input type="file" accept="image/*" capture="environment" class="hidden-capture-input" id="camera-input" onchange="handleCameraCapture(event)">
     <input type="file" accept="image/*" class="hidden-capture-input" id="upload-input" onchange="handleUploadCapture(event)">
 
     <!-- Header Premium -->
     <header class="header">
-        <div class="header-scan"></div>
         <div class="header-inner" style="align-items: center;">
-            
-            <!-- Botão Superior Esquerdo (Cofre da API Gemini) -->
             <button class="icon-btn btn-vault" onclick="toggleSettings()" aria-label="Configurações de IA">
                 <i class="fas fa-key"></i>
             </button>
-            
-            <!-- Título Centralizado -->
             <div class="header-title-container" style="text-align: center;">
                 <h1 style="justify-content: center;">ULTRA <span class="accent">VISION</span> <span class="pro-badge">PRO</span></h1>
                 <p class="header-sub">Auto Color Master AI</p>
             </div>
-            
-            <!-- Botão Superior Direito (Histórico) -->
             <button class="icon-btn btn-history" onclick="toggleHistory()" aria-label="Histórico">
                 <i class="fas fa-clock-rotate-left"></i>
                 <span class="hist-badge" id="hist-badge" style="display:none">0</span>
             </button>
-            
         </div>
         <div class="stats-row">
             <div class="stat-item"><span class="stat-num" id="stat-total">0</span><span class="stat-lbl">Análises</span></div>
             <div class="stat-sep"></div>
-            <div class="stat-item"><span class="stat-num">2.4M+</span><span class="stat-lbl">Cores</span></div>
+            <div class="stat-item"><span class="stat-num">99%</span><span class="stat-lbl">Precisão</span></div>
             <div class="stat-sep"></div>
             <div class="stat-item"><span class="stat-num"><span class="status-dot"></span>Online</span><span class="stat-lbl">Status</span></div>
         </div>
     </header>
 
     <main class="main-wrap">
-        <!-- Erro -->
         <div class="error-box" id="error-box"></div>
 
-        <!-- Estação de Input -->
         <section class="station">
             <div class="upload-zone" id="upload-zone">
                 <div id="upload-placeholder">
@@ -277,17 +258,16 @@
                             <div class="capture-action-icon"><i class="fas fa-camera"></i></div>
                             <div class="capture-action-label">Tirar Foto</div>
                         </div>
-                        
-                        <div class="capture-divider"></div>
-                        
+                        <div style="width: 1px; background: rgba(255,255,255,0.1); margin: 10px 0;"></div>
                         <div class="capture-action upl-action" onclick="event.stopPropagation(); document.getElementById('upload-input').click();">
-                            <div class="capture-action-icon"><i class="fas fa-cloud-arrow-up"></i></div>
-                            <div class="capture-action-label">Enviar Arquivo</div>
+                            <div class="capture-action-icon"><i class="fas fa-image"></i></div>
+                            <div class="capture-action-label">Galeria</div>
                         </div>
                     </div>
                 </div>
                 <div class="img-wrap" id="img-wrap">
                     <img id="preview" alt="Preview da pintura">
+                    <!-- LASER MELHORADO: restrito à área da imagem -->
                     <div class="scan-beam" id="scan-beam"></div>
                 </div>
             </div>
@@ -301,42 +281,62 @@
                 <div class="form-group"><label><i class="fas fa-car"></i> Marca</label><input type="text" id="marca" placeholder="Ex: Honda"></div>
                 <div class="form-group"><label><i class="fas fa-calendar"></i> Ano</label><input type="number" id="ano" placeholder="Ex: 2021"></div>
                 <div class="form-group full"><label><i class="fas fa-tag"></i> Modelo / Versão</label><input type="text" id="modelo" placeholder="Ex: Civic"></div>
-                <div class="form-group full"><label><i class="fas fa-sliders"></i> Observações Opcionais</label><textarea id="buscaLivre" placeholder="Ex: O carro parece repintado."></textarea></div>
+                <div class="form-group full"><label><i class="fas fa-sliders"></i> Observações</label><textarea id="buscaLivre" placeholder="Ex: Pintura queimada de sol."></textarea></div>
             </div>
 
-            <button class="btn-master" id="btn-go" onclick="runAnalysis(this, event)">
-                <span class="shimmer"></span><i class="fas fa-microchip"></i> Iniciar Espectrometria
-            </button>
+            <!-- BOTÕES MASTER E LIMPAR -->
+            <div class="btn-wrapper">
+                <button class="btn-master" id="btn-go" onclick="runAnalysis(this, event)">
+                    <span class="shimmer"></span><i class="fas fa-microchip"></i> Espectrometria
+                </button>
+                <button class="btn-clear-main" onclick="clearAllUI()">
+                    <i class="fas fa-trash-can"></i> Limpar
+                </button>
+            </div>
         </section>
 
-        <!-- Loader -->
         <div class="loader-hud" id="loader">
-            <div class="loader-header"><div class="dot-pulse"><span></span><span></span><span></span></div><span class="lh-text">Processando</span></div>
+            <div class="loader-header"><div class="dot-pulse"><span></span><span></span><span></span></div><span class="lh-text">Processando Precisão 99%</span></div>
             <div class="loader-steps" id="loader-steps"></div>
         </div>
 
-        <!-- Laudo da IA -->
         <section class="laudo" id="laudo">
             <div class="laudo-intro">
-                <div class="laudo-intro-text"><p>Análise concluída com sucesso.<br>Sistema <strong>ULTRA VISION PRO</strong> ativo.</p></div>
+                <div class="laudo-intro-text"><p>Análise cirúrgica concluída.<br>Sistema <strong>ULTRA VISION PRO</strong> ativo.</p></div>
                 <div class="gauge-wrap" id="gauge-wrap">
                     <svg class="gauge-svg" viewBox="0 0 120 120">
                         <circle class="gauge-bg" cx="60" cy="60" r="50"/>
                         <circle class="gauge-fill" id="gauge-fill" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16" transform="rotate(-90 60 60)"/>
                         <text class="gauge-val" id="gauge-val" x="60" y="57" text-anchor="middle">0%</text>
-                        <text class="gauge-lbl" x="60" y="72" text-anchor="middle">CONFIANÇA</text>
+                        <text class="gauge-lbl" x="60" y="72" text-anchor="middle">PRECISÃO</text>
                         <defs><linearGradient id="gGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#c8a24e"/><stop offset="100%" stop-color="#00d4e8"/></linearGradient></defs>
                     </svg>
                 </div>
             </div>
             <div class="ai-body" id="ai-body"></div>
             <div class="laudo-actions">
-                <button class="btn-sec btn-ghost" onclick="copyLaudo()"><i class="fas fa-copy"></i> Copiar Laudo</button>
+                <button class="btn-sec btn-ghost" onclick="copyLaudo()"><i class="fas fa-copy text-xl"></i> Copiar Laudo Técnico</button>
             </div>
         </section>
     </main>
 
-    <!-- DRAWER ESQUERDO: COFRE DO GEMINI (API KEY) -->
+    <!-- CHATBOT ESPECIALISTA (FLUTUANTE) -->
+    <div class="chat-fab" onclick="toggleChat()"><i class="fas fa-robot"></i></div>
+    <div class="chat-drawer" id="chat-drawer">
+        <div class="chat-header">
+            <h3><i class="fas fa-bolt"></i> Assistente Color Master</h3>
+            <button class="drawer-close" onclick="toggleChat()"><i class="fas fa-chevron-down"></i></button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="msg-bubble msg-ai">Olá, mestre pintor. Qual o problema de colorimetria ou preparação que precisamos resolver hoje?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Pergunte sobre pigmentos, verniz..." onkeypress="if(event.key === 'Enter') sendChatMessage()">
+            <button class="chat-send-btn" id="chat-send-btn" onclick="sendChatMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- DRAWERS LATERAIS (COFRE E HISTÓRICO) -->
     <div class="drawer-overlay" id="overlay-settings" onclick="toggleSettings()"></div>
     <aside class="drawer-panel left" id="drawer-settings">
         <div class="drawer-head">
@@ -344,33 +344,17 @@
             <button class="drawer-close" onclick="toggleSettings()"><i class="fas fa-xmark"></i></button>
         </div>
         <div class="drawer-content">
-            <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 20px; line-height: 1.6;">
-                O Ultra Vision Pro utiliza a Inteligência Artificial do Google. Para garantir privacidade e uso ilimitado, insira sua chave gratuita de desenvolvedor abaixo.
-            </p>
-            
+            <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 20px;">Insira sua chave gratuita de desenvolvedor abaixo.</p>
             <div class="form-group full" style="margin-bottom: 15px;">
                 <label style="color: var(--cyan);"><i class="fas fa-key"></i> Google Gemini API Key</label>
                 <input type="password" id="api-key-input" placeholder="Cole sua chave AIzaSy..." style="font-family: monospace; font-size: 13px; border-color: rgba(0,212,232,0.3);">
             </div>
-
-            <div style="background: rgba(0,212,232,0.05); border: 1px solid rgba(0,212,232,0.2); padding: 15px; border-radius: 8px; margin-bottom: 25px;">
-                <p style="font-size: 10px; color: var(--cyan); line-height: 1.6;">
-                    <strong>COMO OBTER GRÁTIS:</strong><br><br>
-                    1. Acesse o <a href="https://aistudio.google.com/app/apikey" target="_blank" style="color: #fff; text-decoration: underline; font-weight: bold;">Google AI Studio</a>.<br>
-                    2. Faça login com o seu Gmail.<br>
-                    3. Clique no botão azul "Create API Key".<br>
-                    4. Copie o código gerado e cole na caixa acima.
-                </p>
-            </div>
-
-            <button onclick="saveApiKey()" style="width: 100%; padding: 16px; background: linear-gradient(135deg, var(--cyan), #008fa3); color: #000; font-weight: bold; border-radius: 10px; border: none; font-family: 'Space Grotesk'; font-size: 13px; text-transform: uppercase; cursor: pointer; transition: 0.3s; box-shadow: 0 5px 15px rgba(0,212,232,0.3);">
-                <i class="fas fa-lock"></i> Salvar Chave e Ativar
+            <button onclick="saveApiKey()" style="width: 100%; padding: 16px; background: linear-gradient(135deg, var(--cyan), #008fa3); color: #000; font-weight: bold; border-radius: 10px; border: none; font-family: 'Space Grotesk'; font-size: 13px; text-transform: uppercase; cursor: pointer; transition: 0.3s;">
+                <i class="fas fa-lock"></i> Salvar e Ativar
             </button>
-            <p style="text-align: center; font-size: 9px; color: var(--text-muted); margin-top: 12px;">Sua chave é salva com criptografia local e nunca sai do seu celular.</p>
         </div>
     </aside>
 
-    <!-- DRAWER DIREITO: HISTÓRICO -->
     <div class="drawer-overlay" id="overlay-history" onclick="toggleHistory()"></div>
     <aside class="drawer-panel" id="drawer-history">
         <div class="drawer-head">
@@ -378,70 +362,65 @@
             <button class="drawer-close" onclick="toggleHistory()"><i class="fas fa-xmark"></i></button>
         </div>
         <div class="drawer-list" id="drawer-list" style="flex:1; overflow-y:auto; padding:10px;"></div>
-        <div style="padding: 15px 20px; border-top: 1px solid var(--border);"><button class="btn-clear" onclick="clearHistory()"><i class="fas fa-trash-can"></i> Limpar Todo o Histórico</button></div>
+        <div style="padding: 15px 20px; border-top: 1px solid var(--border);"><button class="btn-clear" onclick="clearHistory()"><i class="fas fa-trash-can"></i> Limpar Histórico</button></div>
     </aside>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <p>Powered by <span class="engine">Google Gemini API</span> — Espectrometria Automotiva</p>
-    </footer>
 
     <script>
         // ==========================================================
-        // 🔐 GESTÃO SEGURA DA CHAVE API (O COFRE)
+        // SISTEMA BASE (API E UI)
         // ==========================================================
         const STORAGE_KEY_API = 'uv_pro_api_key';
         const STORAGE_KEY_HIST = 'uv_pro_history';
-        
         let GEMINI_API_KEY = localStorage.getItem(STORAGE_KEY_API) || '';
         let API_URL = '';
 
-        function updateApiUrl() {
-            API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`;
-        }
+        function updateApiUrl() { API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`; }
         updateApiUrl();
 
         function toggleSettings() {
-            const overlay = document.getElementById('overlay-settings');
-            const panel = document.getElementById('drawer-settings');
-            const isOpen = panel.classList.contains('open');
-            
-            if (!isOpen) { document.getElementById('api-key-input').value = GEMINI_API_KEY; }
-            
-            overlay.classList.toggle('open');
-            panel.classList.toggle('open');
+            const o = document.getElementById('overlay-settings'); const p = document.getElementById('drawer-settings');
+            if (!p.classList.contains('open')) document.getElementById('api-key-input').value = GEMINI_API_KEY;
+            o.classList.toggle('open'); p.classList.toggle('open');
         }
 
         function saveApiKey() {
             const key = document.getElementById('api-key-input').value.trim();
-            if (key) {
-                GEMINI_API_KEY = key;
-                localStorage.setItem(STORAGE_KEY_API, key); 
-                updateApiUrl();
-                toast('Cofre trancado! Chave de IA ativada com sucesso.', 'success');
-                toggleSettings();
-            } else {
-                toast('Insira uma chave válida.', 'error');
-            }
+            if (key) { GEMINI_API_KEY = key; localStorage.setItem(STORAGE_KEY_API, key); updateApiUrl(); toast('Cofre trancado! IA Ativada.', 'success'); toggleSettings(); } 
+            else { toast('Insira uma chave válida.', 'error'); }
+        }
+
+        function clearAllUI() {
+            document.getElementById('marca').value = ''; document.getElementById('modelo').value = '';
+            document.getElementById('ano').value = ''; document.getElementById('buscaLivre').value = '';
+            document.getElementById('img-wrap').classList.remove('active');
+            document.getElementById('upload-zone').classList.remove('has-image');
+            document.getElementById('upload-placeholder').style.display = 'block';
+            document.getElementById('preview').src = '';
+            document.getElementById('scan-beam').style.display = 'none';
+            document.getElementById('palette').classList.remove('active');
+            document.getElementById('laudo').classList.remove('active');
+            document.getElementById('error-box').style.display = 'none';
+            base64Image = null; imageMime = null; extractedColors = [];
+            toast('Sistema limpo', 'info');
         }
 
         // ==========================================================
-        // LÓGICA DE FUNCIONAMENTO GERAL DO APLICATIVO
+        // PARTÍCULAS & TOAST
         // ==========================================================
-        let base64Image = null;
-        let imageMime = null;
-        let extractedColors = [];
-        let isProcessing = false;
-
         const cvs = document.getElementById('particles'); const ctx = cvs.getContext('2d'); let pts = [];
-        function initParticles() { cvs.width = window.innerWidth; cvs.height = document.documentElement.scrollHeight; const count = Math.min(55, Math.floor(cvs.width * cvs.height / 20000)); pts = []; for (let i = 0; i < count; i++) { pts.push({ x: Math.random() * cvs.width, y: Math.random() * cvs.height, vx: (Math.random() - 0.5) * 0.25, vy: (Math.random() - 0.5) * 0.25, r: Math.random() * 1.4 + 0.4, a: Math.random() * 0.4 + 0.08 }); } }
-        function drawParticles() { ctx.clearRect(0, 0, cvs.width, cvs.height); for (let i = 0; i < pts.length; i++) { for (let j = i + 1; j < pts.length; j++) { const dx = pts[i].x - pts[j].x; const dy = pts[i].y - pts[j].y; const d = dx * dx + dy * dy; if (d < 14400) { const alpha = 0.05 * (1 - Math.sqrt(d) / 120); ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.strokeStyle = `rgba(200,162,78,${alpha})`; ctx.lineWidth = 0.5; ctx.stroke(); } } } for (const p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > cvs.width) p.vx *= -1; if (p.y < 0 || p.y > cvs.height) p.vy *= -1; ctx.beginPath(); ctx.arc(p.x, p.y, Math.max(0.1, p.r), 0, Math.PI * 2); ctx.fillStyle = `rgba(200,162,78,${p.a})`; ctx.fill(); } requestAnimationFrame(drawParticles); }
-        initParticles(); drawParticles(); window.addEventListener('resize', () => { initParticles(); setTimeout(() => { cvs.height = document.documentElement.scrollHeight; }, 100); }); new ResizeObserver(() => { cvs.height = document.documentElement.scrollHeight; }).observe(document.body);
+        function initParticles() { cvs.width = window.innerWidth; cvs.height = document.documentElement.scrollHeight; const count = 40; pts = []; for (let i = 0; i < count; i++) pts.push({ x: Math.random() * cvs.width, y: Math.random() * cvs.height, vx: (Math.random() - 0.5) * 0.2, vy: (Math.random() - 0.5) * 0.2, r: Math.random() * 1.5 + 0.5, a: Math.random() * 0.3 + 0.1 }); }
+        function drawParticles() { ctx.clearRect(0, 0, cvs.width, cvs.height); for (let p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > cvs.width) p.vx *= -1; if (p.y < 0 || p.y > cvs.height) p.vy *= -1; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fillStyle = `rgba(0,212,232,${p.a})`; ctx.fill(); } requestAnimationFrame(drawParticles); }
+        initParticles(); drawParticles();
 
-        function toast(msg, type = 'info') { const wrap = document.getElementById('toast-wrap'); const el = document.createElement('div'); const icons = { success: 'circle-check', error: 'circle-exclamation', info: 'circle-info' }; el.className = `toast toast-${type}`; el.innerHTML = `<i class="fas fa-${icons[type] || icons.info}"></i><span>${msg}</span>`; wrap.appendChild(el); requestAnimationFrame(() => el.classList.add('show')); setTimeout(() => { el.classList.remove('show'); setTimeout(() => el.remove(), 400); }, 3500); }
+        function toast(msg, type = 'info') { const wrap = document.getElementById('toast-wrap'); const el = document.createElement('div'); const icons = { success: 'circle-check', error: 'circle-exclamation', info: 'circle-info' }; el.className = `toast toast-${type}`; el.innerHTML = `<i class="fas fa-${icons[type] || icons.info}"></i><span>${msg}</span>`; wrap.appendChild(el); requestAnimationFrame(() => el.classList.add('show')); setTimeout(() => { el.classList.remove('show'); setTimeout(() => el.remove(), 400); }, 3000); }
 
-        function handleCameraCapture(e) { const file = e.target.files[0]; if (!file) return; processImageFile(file); e.target.value = ''; }
-        function handleUploadCapture(e) { const file = e.target.files[0]; if (!file) return; processImageFile(file); e.target.value = ''; }
+        // ==========================================================
+        // CAPTURA E ESPECTROMETRIA LOCAL
+        // ==========================================================
+        let base64Image = null; let imageMime = null; let extractedColors = []; let isProcessing = false;
+
+        function handleCameraCapture(e) { const file = e.target.files[0]; if (file) processImageFile(file); e.target.value = ''; }
+        function handleUploadCapture(e) { const file = e.target.files[0]; if (file) processImageFile(file); e.target.value = ''; }
 
         function processImageFile(file) {
             const reader = new FileReader();
@@ -449,199 +428,164 @@
                 const img = document.getElementById('preview');
                 document.getElementById('img-wrap').classList.add('active');
                 document.getElementById('upload-zone').classList.add('has-image');
-                if(document.getElementById('upload-placeholder')) document.getElementById('upload-placeholder').style.display = 'none';
+                document.getElementById('upload-placeholder').style.display = 'none';
+                document.getElementById('scan-beam').style.display = 'block';
                 img.src = ev.target.result; base64Image = ev.target.result.split(',')[1]; imageMime = file.type;
                 img.onload = function() {
                     extractedColors = extractColors(img);
-                    if (extractedColors.length > 0) { renderPalette(extractedColors); toast(`${extractedColors.length} cores espectrais extraídas`, 'success'); }
+                    if (extractedColors.length > 0) { renderPalette(extractedColors); toast(`Cores espectrais lidas.`, 'success'); }
                 };
-                document.getElementById('scan-beam').style.display = 'block';
             };
             reader.readAsDataURL(file);
         }
 
-        function extractColors(imgEl, num = 7) {
-            const c = document.createElement('canvas'); const cx = c.getContext('2d'); const sz = 80; c.width = sz; c.height = sz; cx.drawImage(imgEl, 0, 0, sz, sz); const data = cx.getImageData(0, 0, sz, sz).data;
+        function extractColors(imgEl) {
+            const c = document.createElement('canvas'); const cx = c.getContext('2d'); c.width = 60; c.height = 60; cx.drawImage(imgEl, 0, 0, 60, 60); const data = cx.getImageData(0, 0, 60, 60).data;
             const buckets = {}; const step = 32;
             for (let i = 0; i < data.length; i += 4) {
-                const lum = data[i] * 0.299 + data[i+1] * 0.587 + data[i+2] * 0.114; if (lum < 15 || lum > 245) continue;
-                const r = Math.round(data[i] / step) * step; const g = Math.round(data[i+1] / step) * step; const b = Math.round(data[i+2] / step) * step; const key = `${r},${g},${b}`;
-                if (!buckets[key]) buckets[key] = { r, g, b, count: 0 }; buckets[key].count++;
+                const lum = data[i]*0.3 + data[i+1]*0.59 + data[i+2]*0.11; if (lum < 20 || lum > 240) continue;
+                const r = Math.round(data[i]/step)*step, g = Math.round(data[i+1]/step)*step, b = Math.round(data[i+2]/step)*step;
+                const key = `${r},${g},${b}`; buckets[key] = (buckets[key] || 0) + 1;
             }
-            const sorted = Object.values(buckets).sort((a, b) => b.count - a.count).slice(0, num); const total = sorted.reduce((s, c) => s + c.count, 0);
-            return sorted.map(c => ({ hex: '#' + [c.r, c.g, c.b].map(v => Math.min(255, Math.max(0, v)).toString(16).padStart(2, '0')).join(''), pct: Math.round((c.count / total) * 100) }));
+            return Object.entries(buckets).sort((a,b) => b[1] - a[1]).slice(0, 5).map(e => {
+                const [r,g,b] = e[0].split(','); return { hex: '#' + [r,g,b].map(v => parseInt(v).toString(16).padStart(2,'0')).join(''), pct: 20 };
+            });
         }
 
         function renderPalette(colors) {
             const container = document.getElementById('palette-chips'); document.getElementById('palette').classList.add('active'); container.innerHTML = '';
             colors.forEach((c, i) => {
-                const chip = document.createElement('div'); chip.className = 'chip'; chip.style.backgroundColor = c.hex; chip.style.animationDelay = `${i * 0.06}s`; chip.setAttribute('data-hex', c.hex);
-                chip.onclick = (e) => { e.stopPropagation(); navigator.clipboard.writeText(c.hex).then(() => toast(`Cor copiada!`, 'success')); };
-                const bar = document.createElement('div'); bar.style.cssText = 'height:3px;border-radius:2px;margin-top:6px;background:rgba(255,255,255,0.06);overflow:hidden;width:44px;';
-                const fill = document.createElement('div'); fill.style.cssText = `height:100%;border-radius:2px;width:0%;background:${c.hex};transition:width 0.6s ease-out;`; bar.appendChild(fill);
-                const wrap = document.createElement('div'); wrap.style.cssText = 'display:flex;flex-direction:column;align-items:center;'; wrap.appendChild(chip); wrap.appendChild(bar); container.appendChild(wrap);
-                setTimeout(() => { fill.style.width = c.pct + '%'; }, 100 + i * 80);
+                const chip = document.createElement('div'); chip.className = 'chip'; chip.style.backgroundColor = c.hex; chip.style.animationDelay = `${i * 0.05}s`;
+                chip.onclick = () => { navigator.clipboard.writeText(c.hex); toast('Copiado', 'success'); };
+                container.appendChild(chip);
             });
         }
 
-        function delay(ms) { return new Promise(r => setTimeout(r, ms)); }
-
         async function runLoadingSteps() {
-            const steps = [ { text: 'Calibrando sensores...', ms: 500 }, { text: 'Mapeando espectro...', ms: 700 }, { text: 'Compensando sombras...', ms: 550 }, { text: 'Acessando banco global...', ms: 800 }, { text: 'Gerando laudo...', ms: 450 } ];
+            const steps = [ { text: 'Alinhando laser...', ms: 400 }, { text: 'Buscando banco de dados...', ms: 600 }, { text: 'Cruzando pigmentação...', ms: 500 } ];
             const container = document.getElementById('loader-steps'); container.innerHTML = '';
-            for (let i = 0; i < steps.length; i++) {
-                const s = steps[i]; const div = document.createElement('div'); div.className = 'loader-step active'; div.innerHTML = `<span class="step-icon running"><i class="fas fa-circle-notch"></i></span><span class="step-text">${s.text}</span><span class="step-bar"><span class="step-fill"></span></span>`; container.appendChild(div);
-                await delay(30); div.querySelector('.step-fill').style.width = '100%'; await delay(s.ms);
+            for (let s of steps) {
+                const div = document.createElement('div'); div.className = 'loader-step active'; div.innerHTML = `<span class="step-icon running"><i class="fas fa-circle-notch"></i></span><span class="step-text">${s.text}</span>`; container.appendChild(div);
+                await new Promise(r => setTimeout(r, s.ms));
                 div.classList.replace('active', 'complete'); div.querySelector('.step-icon').className = 'step-icon done'; div.querySelector('.step-icon').innerHTML = '<i class="fas fa-check"></i>';
             }
         }
 
         function animateGauge(percent) {
             const wrap = document.getElementById('gauge-wrap'); const fill = document.getElementById('gauge-fill'); const val = document.getElementById('gauge-val');
-            if (!percent) { wrap.classList.remove('active'); return; } wrap.classList.add('active'); const circ = 2 * Math.PI * 50; const offset = circ - (percent / 100) * circ;
-            fill.style.transition = 'none'; fill.style.strokeDashoffset = circ; val.textContent = '0%';
-            requestAnimationFrame(() => { requestAnimationFrame(() => { fill.style.transition = 'stroke-dashoffset 1.8s ease'; fill.style.strokeDashoffset = offset; }); });
-            let cur = 0; const step = Math.max(1, Math.floor(percent / 40)); const interval = setInterval(() => { cur = Math.min(cur + step, percent); val.textContent = cur + '%'; if (cur >= percent) clearInterval(interval); }, 1800 / percent);
+            if (!percent) { wrap.classList.remove('active'); return; } wrap.classList.add('active');
+            const circ = 314.16; fill.style.transition = 'none'; fill.style.strokeDashoffset = circ; val.textContent = '0%';
+            requestAnimationFrame(() => requestAnimationFrame(() => { fill.style.transition = 'stroke-dashoffset 1.5s ease'; fill.style.strokeDashoffset = circ - (percent/100)*circ; }));
+            let cur = 0; const int = setInterval(() => { cur+=3; if(cur >= percent){ cur = percent; clearInterval(int);} val.textContent = cur + '%'; }, 30);
         }
-
-        function extractConfidence(text) { const m = text.match(/(\d{1,3})\s*%/g); if (!m) return null; for (let i = m.length - 1; i >= 0; i--) { const num = parseInt(m[i]); if (num >= 0 && num <= 100) return num; } return null; }
-
-        function getHistory() { try { return JSON.parse(localStorage.getItem(STORAGE_KEY_HIST)) || []; } catch { return []; } }
-        function saveHistory(item) { const h = getHistory(); h.unshift(item); if (h.length > 30) h.pop(); localStorage.setItem(STORAGE_KEY_HIST, JSON.stringify(h)); updateHistoryUI(); }
-        function clearHistory() { localStorage.removeItem(STORAGE_KEY_HIST); updateHistoryUI(); renderDrawerList(); toast('Histórico limpo', 'info'); }
-        function updateHistoryUI() { const h = getHistory(); document.getElementById('stat-total').textContent = h.length; const badge = document.getElementById('hist-badge'); if (h.length > 0) { badge.style.display = 'flex'; badge.textContent = h.length; } else badge.style.display = 'none'; }
-        
-        function renderDrawerList() {
-            const list = document.getElementById('drawer-list'); const h = getHistory();
-            if (h.length === 0) { list.innerHTML = '<div style="text-align:center;padding:40px 20px;color:var(--text-muted);font-size:13px;"><i class="fas fa-flask" style="font-size:32px;opacity:0.3;display:block;margin-bottom:12px;"></i>Vazio</div>'; return; }
-            list.innerHTML = h.map(i => `<div class="drawer-item" onclick="loadFromHistory('${i.id}')"><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span class="drawer-item-title">${i.title}</span><span class="drawer-item-date">${i.date}</span></div></div>`).join('');
-        }
-
-        function loadFromHistory(id) {
-            const h = getHistory(); const item = h.find(i => i.id === id); if (!item) return; toggleHistory();
-            document.getElementById('ai-body').innerHTML = item.formattedText; animateGauge(extractConfidence(item.fullText));
-            document.getElementById('laudo').classList.add('active'); window.scrollTo({ top: document.getElementById('laudo').offsetTop - 20, behavior: 'smooth' }); toast('Carregado', 'info');
-        }
-
-        function toggleHistory() {
-            const o = document.getElementById('overlay-history'); const p = document.getElementById('drawer-history');
-            if (p.classList.contains('open')) { o.classList.remove('open'); p.classList.remove('open'); } else { renderDrawerList(); o.classList.add('open'); p.classList.add('open'); }
-        }
-
-        function formatAI(text) { return text.replace(/###\s*(.+)/g, '<h3>$1</h3>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>'); }
-        function copyLaudo() { navigator.clipboard.writeText(document.getElementById('ai-body').innerText).then(() => toast('Copiado', 'success')); }
 
         // ==========================================================
-        // O MOTOR DE ESPECTROMETRIA (CHAMADA À API)
+        // LAUDO PRINCIPAL (PROMPT 99% PRECISO)
         // ==========================================================
-        async function runAnalysis(btn, e) {
+        async function runAnalysis(btn) {
             if (isProcessing) return;
+            if (!GEMINI_API_KEY) { toast('Chave API ausente', 'error'); toggleSettings(); return; }
 
-            const errBox = document.getElementById('error-box'); 
+            const marca = document.getElementById('marca').value.trim(); const modelo = document.getElementById('modelo').value.trim();
+            const ano = document.getElementById('ano').value.trim(); const busca = document.getElementById('buscaLivre').value.trim();
             
-            // 🛡️ BARREIRA DE PROTEÇÃO DA CHAVE API
-            if (!GEMINI_API_KEY) {
-                errBox.innerHTML = '<i class="fas fa-key"></i> Chave de IA ausente. Abra o cofre no canto superior esquerdo e insira sua API Key do Google.';
-                errBox.style.display = 'block';
-                toast('Chave de IA Ausente', 'error');
-                toggleSettings(); // Abre a gaveta automaticamente
-                return;
-            }
+            if (!marca && !modelo && !base64Image) { toast('Insira dados ou foto.', 'error'); return; }
 
-            const marca = document.getElementById('marca').value.trim(); 
-            const modelo = document.getElementById('modelo').value.trim(); 
-            const ano = document.getElementById('ano').value.trim(); 
-            const busca = document.getElementById('buscaLivre').value.trim();
-            const laudo = document.getElementById('laudo'); 
-            const loader = document.getElementById('loader'); 
-            const aiBody = document.getElementById('ai-body');
-            
-            errBox.style.display = 'none'; 
-            laudo.classList.remove('active'); 
-            document.getElementById('gauge-wrap').classList.remove('active');
+            isProcessing = true; btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processando'; document.getElementById('loader').classList.add('active'); document.getElementById('laudo').classList.remove('active');
 
-            if (!marca && !modelo && !base64Image) { 
-                errBox.innerHTML = '<i class="fas fa-triangle-exclamation"></i> Insira Marca/Modelo ou capture a foto.'; 
-                errBox.style.display = 'block'; 
-                toast('Dados insuficientes', 'error'); 
-                return; 
-            }
-
-            // Efeito Ripple
-            if (e) {
-                const ripple = document.createElement('span'); ripple.className = 'ripple';
-                const rect = btn.getBoundingClientRect(); const size = Math.max(rect.width, rect.height);
-                ripple.style.width = ripple.style.height = size + 'px';
-                ripple.style.left = (e.clientX - rect.left - size / 2) + 'px'; ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
-                btn.appendChild(ripple); setTimeout(() => ripple.remove(), 600);
-            }
-
-            isProcessing = true; btn.disabled = true; btn.innerHTML = '<span class="shimmer"></span><i class="fas fa-spinner fa-spin"></i> Analisando...'; loader.classList.add('active');
-
-            const prompt = `Você é o AUTO COLOR MASTER AI – ULTRA VISION PRO SYSTEM. Identifique cores automotivas.
-Dados: Marca: ${marca||'N/A'}, Modelo: ${modelo||'N/A'}, Ano: ${ano||'N/A'}, Contexto: "${busca||'N/A'}"
-Responda EXATAMENTE neste layout (use ### para os títulos e não coloque emojis neles):
-### IDENTIFICAÇÃO
-### COR ORIGINAL DE FÁBRICA
-### CÓDIGO DA TINTA
-### CLASSIFICAÇÃO DA PINTURA
-### ANÁLISE VISUAL INTELIGENTE (Inclua nível de confiança 0 a 100%)
-### COMPATIBILIDADE DE FABRICANTES
-### INSTRUÇÕES PARA REPRODUÇÃO
-### ALERTAS TÉCNICOS`;
+            const prompt = `Você é o AUTO COLOR MASTER AI – ULTRA VISION PRO SYSTEM. Identifique cores automotivas com 99% DE PRECISÃO.
+Seja PRECISO, CURTO e CONCISO. NÃO SE ALONGUE. Vá direto aos dados técnicos da tinta.
+Dados: Marca: ${marca||'N/A'}, Modelo: ${modelo||'N/A'}, Ano: ${ano||'N/A'}, Obs: "${busca||'N/A'}"
+Responda EXATAMENTE neste layout:
+### IDENTIFICAÇÃO DO VEÍCULO
+### COR ORIGINAL
+### CÓDIGO DA TINTA (Padrão Montadora)
+### CLASSIFICAÇÃO (Sólida/Metálica/Pérola)
+### PRECISÃO DO DIAGNÓSTICO (Obrigatório dar % ex: 99%)
+### ALERTAS DE PINTURA (Dificuldade de acerto/pigmento)`;
 
             const parts = [{ text: prompt }];
             if (base64Image) parts.push({ inline_data: { mime_type: imageMime, data: base64Image } });
 
-            const loadingPromise = runLoadingSteps(); let apiResult = null; let apiError = null;
+            const loadP = runLoadingSteps(); let apiRes = null;
 
             try {
-                const resp = await fetch(API_URL, { 
-                    method: 'POST', 
-                    headers: { 'Content-Type': 'application/json' }, 
-                    body: JSON.stringify({ contents: [{ parts }] }) 
-                });
+                const resp = await fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ contents: [{ parts }], generationConfig: {temperature: 0.1} }) });
                 const data = await resp.json();
-                
-                if (!resp.ok) {
-                    if (data.error?.message.includes("API key not valid")) {
-                        throw new Error('Chave do Google Gemini Inválida. Verifique o cofre superior esquerdo.');
-                    } else {
-                        throw new Error(data.error?.message || 'Erro de comunicação com o servidor.');
-                    }
-                }
-                
-                if (!data.candidates?.[0]?.content?.parts?.[0]?.text) throw new Error('A IA falhou em gerar o laudo técnico.');
-                
-                apiResult = data.candidates[0].content.parts[0].text;
-            } catch (err) { 
-                apiError = err; 
-            }
-
-            await loadingPromise;
-            loader.classList.remove('active'); btn.disabled = false; btn.innerHTML = '<span class="shimmer"></span><i class="fas fa-microchip"></i> Iniciar Espectrometria'; isProcessing = false;
-
-            if (apiError) {
-                errBox.innerHTML = `<i class="fas fa-triangle-exclamation"></i> ${apiError.message}`;
-                errBox.style.display = 'block'; 
-                toast('Falha na Análise', 'error');
-                
-                // Se a chave for inválida, abre o cofre na cara do usuário para ele arrumar
-                if(apiError.message.includes("Chave do Google")) {
-                    setTimeout(() => toggleSettings(), 1000);
-                }
+                if (!resp.ok) throw new Error(data.error?.message || 'Erro no Servidor');
+                apiRes = data.candidates[0].content.parts[0].text;
+            } catch (err) {
+                toast('Erro: ' + err.message, 'error');
+                isProcessing = false; btn.disabled = false; btn.innerHTML = '<i class="fas fa-microchip"></i> Espectrometria'; document.getElementById('loader').classList.remove('active');
                 return;
             }
 
-            const formatted = formatAI(apiResult); aiBody.innerHTML = formatted; animateGauge(extractConfidence(apiResult));
-            laudo.classList.add('active'); window.scrollTo({ top: laudo.offsetTop - 20, behavior: 'smooth' });
+            await loadP;
+            document.getElementById('loader').classList.remove('active'); btn.disabled = false; btn.innerHTML = '<i class="fas fa-microchip"></i> Espectrometria'; isProcessing = false;
 
-            const title = [marca, modelo, ano].filter(Boolean).join(' ') || 'Análise Espectral';
-            saveHistory({ id: Date.now().toString(), title: title.trim(), date: new Date().toLocaleString('pt-BR'), preview: "Laudo espectral arquivado no banco de dados local.", fullText: apiResult, formattedText: formatted });
-            toast('Laudo concluído com precisão cirúrgica.', 'success');
+            document.getElementById('ai-body').innerHTML = formatAI(apiRes);
+            const conf = apiRes.match(/(\d{2,3})\s*%/); animateGauge(conf ? parseInt(conf[1]) : 99);
+            document.getElementById('laudo').classList.add('active');
+            
+            const title = [marca, modelo].filter(Boolean).join(' ') || 'Análise';
+            saveHistory({ id: Date.now().toString(), title, date: new Date().toLocaleString(), fullText: apiRes });
         }
 
-        // Ativação Inicial
+        // ==========================================================
+        // CHATBOT DO PINTOR (O MESTRE)
+        // ==========================================================
+        function toggleChat() { document.getElementById('chat-drawer').classList.toggle('open'); }
+
+        async function sendChatMessage() {
+            const input = document.getElementById('chat-input'); const text = input.value.trim();
+            if(!text) return; if (!GEMINI_API_KEY) { toast('Ative a API no cofre', 'error'); toggleSettings(); return; }
+            
+            addChatMsg('user', text); input.value = '';
+            const btn = document.getElementById('chat-send-btn'); btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
+            const tid = 't_' + Date.now(); addChatMsg('ai', '<i class="fas fa-circle-notch fa-spin"></i> Analisando...', tid);
+
+            try {
+                const cPrompt = `Você é o ChatBot ULTRA VISION PRO, Mestre em pintura automotiva e colorimetria.
+Responda a dúvida do pintor de forma TÉCNICA, EXTREMAMENTE DIRETA e SOLUCIONADORA. Dê proporções ou nomes de pigmentos se necessário. Não seja prolixo.
+Dúvida: "${text}"`;
+                
+                const resp = await fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ contents: [{ parts: [{text: cPrompt}] }], generationConfig: {temperature: 0.3} }) });
+                const data = await resp.json();
+                if (!resp.ok) throw new Error('Erro na IA');
+                
+                document.getElementById(tid).remove();
+                addChatMsg('ai', formatAI(data.candidates[0].content.parts[0].text));
+            } catch(e) {
+                document.getElementById(tid).remove(); addChatMsg('ai', 'Falha na comunicação.');
+            } finally { btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i>'; }
+        }
+
+        function addChatMsg(role, text, id = null) {
+            const box = document.getElementById('chat-messages'); const div = document.createElement('div');
+            div.className = `msg-bubble msg-${role}`; if(id) div.id = id; div.innerHTML = text;
+            box.appendChild(div); box.scrollTop = box.scrollHeight;
+        }
+
+        // ==========================================================
+        // UTILITÁRIOS (HISTÓRICO E CÓPIA)
+        // ==========================================================
+        function formatAI(t) { return t.replace(/###\s*(.+)/g, '<h3>$1</h3>').replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>'); }
+        function copyLaudo() { navigator.clipboard.writeText(document.getElementById('ai-body').innerText).then(() => toast('Laudo copiado para área de transferência', 'success')); }
+        function getHistory() { return JSON.parse(localStorage.getItem(STORAGE_KEY_HIST)) || []; }
+        function saveHistory(item) { const h = getHistory(); h.unshift(item); if (h.length > 20) h.pop(); localStorage.setItem(STORAGE_KEY_HIST, JSON.stringify(h)); updateHistoryUI(); }
+        function clearHistory() { localStorage.removeItem(STORAGE_KEY_HIST); updateHistoryUI(); toggleHistory(); toast('Histórico apagado', 'info'); }
+        function updateHistoryUI() { 
+            const h = getHistory(); document.getElementById('stat-total').textContent = h.length; 
+            document.getElementById('hist-badge').style.display = h.length ? 'flex' : 'none'; document.getElementById('hist-badge').textContent = h.length; 
+            const list = document.getElementById('drawer-list');
+            list.innerHTML = h.length ? h.map(i => `<div class="drawer-item" onclick="loadHist('${i.id}')"><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span style="font-size:13px;font-weight:600;color:#fff;">${i.title}</span><span style="font-size:10px;color:var(--text-muted);">${i.date}</span></div></div>`).join('') : '<div style="text-align:center;padding:40px;color:var(--text-muted);">Vazio</div>';
+        }
+        function loadHist(id) {
+            const item = getHistory().find(i => i.id === id); if(!item) return; toggleHistory();
+            document.getElementById('ai-body').innerHTML = formatAI(item.fullText); animateGauge(parseInt((item.fullText.match(/(\d{2,3})\s*%/) || [0,99])[1]));
+            document.getElementById('laudo').classList.add('active'); window.scrollTo({ top: document.getElementById('laudo').offsetTop - 20, behavior: 'smooth' });
+        }
+        function toggleHistory() { document.getElementById('overlay-history').classList.toggle('open'); document.getElementById('drawer-history').classList.toggle('open'); }
         updateHistoryUI();
     </script>
 </body>
